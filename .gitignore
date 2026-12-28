@@ -3,3 +3,4 @@ __pycache__/
 opencode.json
 k8s/secret.yaml
 venv/
+.env

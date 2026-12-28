@@ -24,7 +24,7 @@ services:
       - "8000:8000"
     environment:
       DATABASE_URL: postgresql://mediassist:mediassist@db:5432/mediassist
-      SECRET_KEY: ${SECRET_KEY:-change-me-in-production}
+      SECRET_KEY: ${SECRET_KEY:?Definir SECRET_KEY dans .env (voir .env.example)}
       ALGORITHM: HS256
       ACCESS_TOKEN_EXPIRE_MINUTES: 60
       CHROMA_DIR: /app/chroma_store
